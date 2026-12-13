@@ -1,26 +1,26 @@
 class Gofunc < Formula
   desc "Capture and inspect Go runtime traces and profiles"
   homepage "https://gofunc.xyz"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.2.1/gofunc_0.2.1_darwin_arm64.tar.gz"
-      sha256 "405e60dc1f898e270dea23bb92710c0ad4a4e6b5bfa7227c3ce950da1f0f8642"
+      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.3.0/gofunc_0.3.0_darwin_arm64.tar.gz"
+      sha256 "1aa143f18d7c363de06c3b820d409eda5195a3c414ca142ea891a7479b8c736b"
     else
-      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.2.1/gofunc_0.2.1_darwin_amd64.tar.gz"
-      sha256 "bc2f2761481447465995c294bcd4af6d7539b01d726499e11b709c43e11f1e21"
+      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.3.0/gofunc_0.3.0_darwin_amd64.tar.gz"
+      sha256 "0958440633c03e9acbb318e41fffdd68f3bea766fc98e31b510962edfe0ecd7a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.2.1/gofunc_0.2.1_linux_arm64.tar.gz"
-      sha256 "0bc2a27fc8482c6006bc67db9b20f7de911f239d69c0fa481edb05afda29a23d"
+      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.3.0/gofunc_0.3.0_linux_arm64.tar.gz"
+      sha256 "966b41c3116220cad4b79d407191827ce5254ce8ead80eae2d937bfbb089d0e1"
     else
-      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.2.1/gofunc_0.2.1_linux_amd64.tar.gz"
-      sha256 "811363ead53540bcb30cb6fe4955e9971e56f727130448cb78a9f30c772cee0d"
+      url "https://github.com/atharvamhaske/gofunc/releases/download/v0.3.0/gofunc_0.3.0_linux_amd64.tar.gz"
+      sha256 "22507d0587a2fe87a2f126bb08e215814cb21f14b09e31c336e2d4ec585774cb"
     end
   end
 
