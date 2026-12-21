@@ -8,3 +8,11 @@ gofunc lab worker-pool -mode trace > worker-pool.gofunc.json
 ```
 
 Open the report in the [browser laboratory](https://gofunc.xyz/lab). For command examples and local dashboard setup, see the [gofunc repository](https://github.com/atharvamhaske/gofunc).
+
+## Meadows
+
+Pet and theme icons for Finder folders, https://trymeadows.site
+
+```
+brew install --cask atharvamhaske/tap/meadows
+```
