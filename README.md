@@ -14,5 +14,7 @@ Open the report in the [browser laboratory](https://gofunc.xyz/lab). For command
 Pet and theme icons for Finder folders, https://trymeadows.site
 
 ```
-brew install --cask atharvamhaske/tap/meadows
+brew tap atharvamhaske/tap
+brew trust atharvamhaske/tap
+brew install --cask meadows
 ```
