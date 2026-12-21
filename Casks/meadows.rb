@@ -1,6 +1,6 @@
 cask "meadows" do
-  version "0.1.0"
-  sha256 "593df4bd503938a18f8b888e9b131173ae949a47708a2c24baef43930f5e180c"
+  version "0.1.1"
+  sha256 "03ff399836d62f10d1261beaf75fdc2b8a97e55170913376c851333b58f38dcf"
 
   url "https://github.com/atharvamhaske/meadows-releases/releases/download/v#{version}/Meadows.dmg",
       verified: "github.com/atharvamhaske/meadows-releases/"
